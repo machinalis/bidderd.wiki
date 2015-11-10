@@ -50,4 +50,4 @@ type AgentConfig struct {
 
 Of course this is one way to do it. You could of course use `interface{}` or *json.RawMessage but then you would have to parse it/cast it when you use it.
 
-Pull requests are welcomed.
+Why aren't all configuration properties already in the type? It's a good question. :-) Pull requests are welcomed!
