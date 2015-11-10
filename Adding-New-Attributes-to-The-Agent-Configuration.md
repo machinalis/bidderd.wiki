@@ -27,7 +27,7 @@ You have to edit `AgentConfig` to something like this:
 type ProviderConfig struct {
 	Cid    int    `json:"cid"`
 	Adm    string `json:"adm"`
-        // ... etc ..
+	// ... etc ..
 }
 
 type AgentConfig struct {
@@ -44,7 +44,7 @@ type AgentConfig struct {
 	LossFormat         string           `json:"lossFormat"`
 	MinTimeAvailableMs float64          `json:"minTimeAvailableMs"`
 	WinFormat          string           `json:"winFormat"`
-        ProviderConf       ProviderConfig   `json:"providerConfig"`
+	ProviderConf       ProviderConfig   `json:"providerConfig"`
 }
 ```
 
