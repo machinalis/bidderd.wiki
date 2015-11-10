@@ -44,7 +44,7 @@ type AgentConfig struct {
 	LossFormat         string           `json:"lossFormat"`
 	MinTimeAvailableMs float64          `json:"minTimeAvailableMs"`
 	WinFormat          string           `json:"winFormat"`
-	ProviderConf       ProviderConfig   `json:"providerConfig"`
+	ProviderConf       map[string]ProviderConfig   `json:"providerConfig"`
 }
 ```
 
